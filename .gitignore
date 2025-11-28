@@ -1,0 +1,18 @@
+# Archivos de sistema y logs
+.DS_Store
+*.log
+node_modules/
+
+# Terraform - IMPORTANTE
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Archivos comprimidos generados
+*.zip
+
+# Credenciales y variables de entorno (NUNCA SUBIR)
+.env
+*.auto.tfvars
+aws_credentials
